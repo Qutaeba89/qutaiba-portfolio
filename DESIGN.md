@@ -59,7 +59,8 @@ contact. Project case pages live under `/work/[slug]`. English and Swedish.
 
 ## Elevation & Depth
 
-Depth comes from surface steps and borders. Only the primary button glows (amber shadow plus a top inset line).
+Depth comes from surface steps and borders. Amber glow is reserved for the primary button (with a top inset line)
+and the current item on the experience timeline; the scrolled navigation has a 1px edge.
 
 ## Shapes
 
