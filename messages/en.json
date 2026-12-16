@@ -1,7 +1,7 @@
 {
   "Meta": {
     "title": "Qutaiba Aldandachi — Fullstack Developer",
-    "description": "Fullstack developer in Karlskrona, Sweden. Four shipped applications, security-hardened by default, 1,500+ automated tests."
+    "description": "Fullstack developer in Karlskrona, Sweden. Six shipped applications, security-hardened by default, 1,500+ automated tests."
   },
   "Nav": {
     "work": "Work",
@@ -13,7 +13,7 @@
   "Hero": {
     "greeting": "Hi, I'm {name}",
     "headline": "Production software, not class projects.",
-    "subtext": "Fullstack developer in Karlskrona, Sweden. Four shipped applications, 1,500+ automated tests, security handled by default, not bolted on after.",
+    "subtext": "Fullstack developer in Karlskrona, Sweden. Six shipped applications, 1,500+ automated tests, security handled by default, not bolted on after.",
     "ctaWork": "View the work",
     "ctaCV": "Download CV",
     "availableBadge": "Available for new opportunities"
@@ -112,6 +112,22 @@
         "architecture": "Next.js 16, TypeScript, Drizzle ORM over Neon Postgres (EU region), bilingual sv/en via next-intl, Stripe Checkout for card and Klarna, Upstash Redis-backed rate limiting, Resend for branded transactional email, and a GitHub Actions pipeline that runs a secret scan, typecheck, lint, test, and build on every push to main.",
         "security": "Argon2id password hashing with timing-safe handling of unknown emails, progressive account lockout, IDOR-safe queries scoped to the session user everywhere, magic-byte file verification instead of trusting client MIME types, path-traversal-safe file serving, Stripe webhook signature verification, GDPR-compliant erasure that anonymises every table that holds personal data, and an append-only audit log for every admin mutation.",
         "results": "A canvas-based sticker placement tool for previewing decals on a vehicle silhouette (drag, tap, draw, keyboard-nudge, true-to-scale), guest and member checkout, and an admin back office covering orders, refunds, staff roles, and sales/traffic reports with PDF export. 599 tests passing, with the CI gate enforced on every push."
+      },
+      "cachesweep": {
+        "tagline": "A native macOS menu-bar app that frees developer and browser cache without touching your code.",
+        "role": "Solo — design, native development, testing, release",
+        "problem": "A developer Mac quietly fills up with regenerable caches, then free space drops suddenly and nothing says where it went. A careless cleaner can also delete code, credentials or local AI models.",
+        "architecture": "Pure Swift with SwiftUI and AppKit, compiled with swiftc and no third-party dependencies. A preview runs the same code path as a real sweep, Space Watch records sudden drops and which folders grew, and automatic sweeps only run when disk space is low and the Mac is idle.",
+        "security": "Only allowlisted caches are removed. Paths are walked with O_NOFOLLOW and re-checked against protected folders to block symlink and TOCTOU escapes, files open in another process are kept, and the app runs under Hardened Runtime.",
+        "results": "Preview and sweep receipts, sudden-drop reports, an unused-app finder that only moves to Trash, a pre-flight disk check for scripts and AI agents, and light and dark themes. The build script runs the test suite before it installs."
+      },
+      "volvo-v40-cockpit": {
+        "tagline": "An iPad cockpit for a 2018 Volvo V40 Cross Country: navigation, speed limits and read-only engine data.",
+        "role": "Solo — design, native development, testing, release",
+        "problem": "An older car's screen has no modern navigation, live engine data or Swedish driving aids, and many OBD apps are allowed to write to the car's control modules.",
+        "architecture": "Native SwiftUI on Swift 6 strict concurrency with no third-party dependencies. Actors handle GPS and Bluetooth OBD-II telemetry, MapKit handles routing, and a bundled SQLite pack gives offline speed limits for parts of southern and western Sweden.",
+        "security": "A command allowlist permits only read requests to the car. The single exception, clearing fault codes, requires the car to be standing still, a confirmation and a snapshot taken first. Diagnostic logs are file-protected and excluded from backup.",
+        "results": "Four cockpit themes, speed-camera and black-ice alerts, parked-car location, saved places, a maintenance tracker, and Arabic (RTL), English and Swedish. 84 unit tests plus a UI screenshot run."
       },
       "cm-client": {
         "tagline": "Real-time industrial monitoring for AI-powered camera detection on a conveyor belt.",

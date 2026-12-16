@@ -1,7 +1,7 @@
 {
   "Meta": {
     "title": "Qutaiba Aldandachi — Fullstackutvecklare",
-    "description": "Fullstackutvecklare i Karlskrona. Fyra lanserade applikationer, säkerhet inbyggd från start, 1 500+ automatiserade tester."
+    "description": "Fullstackutvecklare i Karlskrona. Sex lanserade applikationer, säkerhet inbyggd från start, 1 500+ automatiserade tester."
   },
   "Nav": {
     "work": "Projekt",
@@ -13,7 +13,7 @@
   "Hero": {
     "greeting": "Hej, jag heter {name}",
     "headline": "Produktionsklar kod, inte skoluppgifter.",
-    "subtext": "Fullstackutvecklare i Karlskrona. Fyra lanserade applikationer, 1 500+ automatiserade tester, säkerhet inbyggd från start, inte påklistrad efteråt.",
+    "subtext": "Fullstackutvecklare i Karlskrona. Sex lanserade applikationer, 1 500+ automatiserade tester, säkerhet inbyggd från start, inte påklistrad efteråt.",
     "ctaWork": "Se projekten",
     "ctaCV": "Ladda ner CV",
     "availableBadge": "Tillgänglig för nya uppdrag"
@@ -112,6 +112,22 @@
         "architecture": "Next.js 16, TypeScript, Drizzle ORM mot Neon Postgres (EU-region), tvåspråkig sv/en via next-intl, Stripe Checkout för kort och Klarna, rate limiting backad av Upstash Redis, Resend för varumärkesanpassad transaktionsmejl, samt ett GitHub Actions-flöde som kör hemlighetsskanning, typkontroll, lint, tester och bygge vid varje push till main.",
         "security": "Argon2id-hashning av lösenord med tidssäker hantering av okända e-postadresser, progressiv kontospärrning, IDOR-säkra frågor som alltid begränsas till sessionens användare, verifiering av filer via magiska bytes istället för att lita på klientens MIME-typ, path-traversal-säker filservering, verifiering av Stripes webhook-signatur, GDPR-anpassad radering som anonymiserar personuppgifter i varje tabell, samt en oföränderlig granskningslogg för varje adminåtgärd.",
         "results": "Ett canvas-baserat verktyg för att placera dekaler på en fordonssiluett (dra, tryck, rita, tangentbordsjustering, skalenligt), utcheckning för både gäster och medlemmar, samt en adminbackend som täcker ordrar, återbetalningar, personalroller och försäljnings-/trafikrapporter med PDF-export. 599 godkända tester, med CI-kontroll vid varje push."
+      },
+      "cachesweep": {
+        "tagline": "En native menyradsapp för macOS som frigör utvecklar- och webbläsarcache utan att röra din kod.",
+        "role": "Ensam utvecklare — design, native-utveckling, testning, release",
+        "problem": "En utvecklar-Mac fylls i det tysta av cache som går att återskapa, sedan sjunker det lediga utrymmet plötsligt utan att något visar varför. Ett oförsiktigt städverktyg kan dessutom radera kod, inloggningsuppgifter eller lokala AI-modeller.",
+        "architecture": "Ren Swift med SwiftUI och AppKit, kompilerad med swiftc utan tredjepartsberoenden. En förhandsvisning kör samma kodväg som en riktig rensning, Space Watch registrerar plötsliga fall och vilka mappar som växt, och automatisk rensning körs bara när disken är nästan full och datorn är inaktiv.",
+        "security": "Bara cache på en tillåtlista tas bort. Sökvägar gås igenom med O_NOFOLLOW och kontrolleras mot skyddade mappar för att stoppa symlänk- och TOCTOU-angrepp, filer som en annan process har öppna sparas, och appen körs med Hardened Runtime.",
+        "results": "Förhandsvisning och kvitto för varje rensning, rapporter om plötsliga fall, en sökning efter oanvända appar som bara flyttar till papperskorgen, en diskkontroll för skript och AI-agenter samt ljust och mörkt tema. Byggskriptet kör testsviten före installation."
+      },
+      "volvo-v40-cockpit": {
+        "tagline": "En iPad-cockpit för en Volvo V40 Cross Country från 2018: navigering, hastighetsgränser och skrivskyddad motordata.",
+        "role": "Ensam utvecklare — design, native-utveckling, testning, release",
+        "problem": "Skärmen i en äldre bil saknar modern navigering, live-data från motorn och svenska körhjälpmedel, och många OBD-appar får skriva till bilens styrenheter.",
+        "architecture": "Native SwiftUI med Swift 6 strict concurrency utan tredjepartsberoenden. Actors hanterar GPS och OBD-II via Bluetooth, MapKit sköter rutter och ett medföljande SQLite-paket ger hastighetsgränser offline för delar av södra och västra Sverige.",
+        "security": "En tillåtlista släpper bara igenom läskommandon till bilen. Enda undantaget, att radera felkoder, kräver att bilen står stilla, en bekräftelse och en ögonblicksbild först. Diagnostikloggar är filskyddade och undantagna från säkerhetskopiering.",
+        "results": "Fyra cockpit-teman, varningar för fartkameror och halka, parkeringsposition, sparade platser, underhållslogg samt arabiska (RTL), engelska och svenska. 84 enhetstester och en UI-körning med skärmbilder."
       },
       "cm-client": {
         "tagline": "Realtidsövervakning för AI-baserad kameradetektion på ett transportband.",
