@@ -7,6 +7,7 @@ export const skillCategories = [
       "Node.js",
       "Java",
       "Spring Boot",
+      "Swift",
       "REST API",
       "Prisma",
       "Drizzle",
@@ -20,6 +21,7 @@ export const skillCategories = [
     key: "frontend",
     items: [
       "React",
+      "SwiftUI",
       "Next.js",
       "Tailwind CSS",
       "TypeScript",

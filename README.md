@@ -21,7 +21,7 @@ standards it describes.<br/>
 ### What this is
 
 A from-scratch Next.js App Router site, not a template. Every project featured on it is real —
-four shipped applications with their actual screenshots, real test counts, and the actual
+six shipped applications with their actual screenshots, real test counts, and the actual
 security decisions made in each one. Content lives in `messages/*.json` and `src/data/projects.ts`,
 fully translated into Swedish, not machine-translated after the fact.
 
@@ -29,7 +29,7 @@ fully translated into Swedish, not machine-translated after the fact.
 
 - **Bilingual routing** — `/en` and `/sv` via `next-intl`, with `hreflang` alternates and
   per-locale canonical URLs (not one blanket canonical for the whole site)
-- **Four case studies** — problem → architecture → security → results, each with real
+- **Six case studies** — problem → architecture → security → results, each with real
   screenshots and an honest code-access note (public repo, private repo, or NDA'd client work)
 - **Generated OG image** — social previews render a real card instead of a blank link
 - **Dark-only, one accent color** — locked theme, no light/dark inconsistency between sections
@@ -38,7 +38,7 @@ fully translated into Swedish, not machine-translated after the fact.
   the message pre-filled; a hidden honeypot field discourages basic bots
 - **Full test coverage** — every component and route has a Vitest + Testing Library test;
   see [`vitest.config.ts`](./vitest.config.ts)
-- **Static where it can be** — home, all four case studies, and both locales are prerendered at
+- **Static where it can be** — home, all six case studies, and both locales are prerendered at
   build time (`generateStaticParams`)
 
 ### Project structure

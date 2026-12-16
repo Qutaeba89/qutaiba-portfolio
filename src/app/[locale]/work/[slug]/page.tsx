@@ -195,7 +195,11 @@ export default async function ProjectPage({
 
       {project.gallery && project.gallery.length > 0 && (
         <div className="border-t border-border">
-          <div className="mx-auto grid max-w-5xl gap-4 px-6 py-14 sm:grid-cols-3">
+          <div
+            className={`mx-auto grid max-w-5xl gap-4 px-6 py-14 ${
+              project.gallery.length === 2 ? "sm:grid-cols-2" : "sm:grid-cols-3"
+            }`}
+          >
             {project.gallery.map((shot) => (
               <div
                 key={shot.src}
